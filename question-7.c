@@ -5,8 +5,8 @@ int main(){
   A = Pi*r*r;
   C=2*Pi*r;
 
-  printf(" The area of circle %f \n",A);
-  printf("the Circumference of circle %f", C);
+  printf(" The area of circle is %f \n",A);
+  printf("the Circumference of circle is %f", C);
 
   return 0;
 
